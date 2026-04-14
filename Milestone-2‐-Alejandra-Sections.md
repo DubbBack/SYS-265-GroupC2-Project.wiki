@@ -8,9 +8,9 @@ This page covers the full configuration of `dhcp01-mice` as the primary ISC DHCP
 * **Gateway:** 172.16.1.2
 ---
 ## Table of Contents
-* DHCP01-mice Configuration
-* DHCP02-mice Configuration
-* Redundancy Test
+* [DHCP01-mice Configuration](#-dhcp01-mice-configuration)
+* [DHCP02-mice Configuration](#-dhcp02-mice-configuration)
+* [Redundancy Test](#-testing-redundancy]
 
 
 <h1> DHCP01-mice Configuration</h1>
