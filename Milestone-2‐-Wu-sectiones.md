@@ -1,5 +1,3 @@
-![SYS-265](https://img.shields.io/badge/SYS--265-Milestone%202-blue?style=for-the-badge) ![Status](https://img.shields.io/badge/Status-Complete-brightgreen?style=for-the-badge) ![Domain](https://img.shields.io/badge/Domain-mice.local-purple?style=for-the-badge)
-
 > **Course:** SYS-265 — Milestone 2
 > **Topic:** Util Configuration and Domain Join
 > **System:** Util — `172.16.1.15/24`
@@ -23,7 +21,6 @@ The goal of this milestone section was to configure Util with correct static net
 - [Step 7 — Join Util to the Domain](#-step-7--join-util-to-the-domain)
 - [Step 8 — Verify the Domain Join](#-step-8--verify-the-domain-join)
 - [Reflection](#-reflection)
-- [Checklist](#-checklist)
 
 ---
 
