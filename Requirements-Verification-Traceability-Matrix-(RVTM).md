@@ -1,4 +1,3 @@
-# Requirements Verification Traceability Matrix
 **Project:** Giant Mice — SYS265 Final Project
 **Domain:** mice.local
 **Status:** All requirements passed
