@@ -19,7 +19,7 @@
 
 | Req # | Description | System(s) | Test Procedure | Status | Proof |
 |-------|-------------|-----------|----------------|--------|-------|
-| 3 | MGMT2 is an Ansible controller that can run interactive commands against all non-Windows, non-firewall systems in the domain. | mgmt02-mice, dhcp1-mice, dhcp2-mice, util-mice, docker-mice | From MGMT2 run `ansible all -m ping` against the full inventory and confirm all non-Windows hosts respond. | Pass | [Link](#) |
+| 3 | MGMT2 is an Ansible controller that can run interactive commands against all non-Windows, non-firewall systems in the domain. | mgmt02-mice, dhcp1-mice, dhcp2-mice, util-mice, docker-mice | From MGMT2 run `ansible all -m ping` against the full inventory and confirm all non-Windows hosts respond. | Pass | [Util](#) |
 | 4 | Deploy an application to Util via an Ansible playbook that has not been covered in class. | mgmt02-mice, util-mice | From MGMT2 run the Ansible playbook targeting Util. Confirm the application is installed and running on Util. | Pass | [Link](#) |
 | 11 | Use Ansible to install an apt package on an Ubuntu host. | mgmt02-mice, docker-mice | Run the Ansible playbook and confirm the apt package is installed on the target host. | Pass | [Link](#) |
 | 12 | Use Ansible to install a yum package on a RockyOS host. | mgmt02-mice, util-mice | Run the Ansible playbook and confirm the yum package is installed on the target host. | Pass | [Link](#) |
