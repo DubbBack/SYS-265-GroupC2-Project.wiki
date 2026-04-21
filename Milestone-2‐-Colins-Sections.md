@@ -46,3 +46,41 @@ sudo apt install -y ansible
 ```
 ansible --version
 ```
+
+# Configure Ansible Controller and Nodes
+## Install and configure OpenSSH
+```
+sudo apt install -y ansible openssh-client sshpass
+```
+### Create an SSH keypair on mgmt02-mice
+```
+ssh-keygen -t ed25519 -C "mgmt02-mice"
+```
+### Then copy the public key to each Linux target:
+```
+ssh-copy-id user@dhcp01-mice
+ssh-copy-id user@dhcp02-mice
+ssh-copy-id user@util01-mice
+```
+### Test plain SSH first before Ansible:
+```
+ssh user@dhcp01-mice
+ssh user@dhcp02-mice
+ssh user@util01-mice
+```
+### Make the Ansible working folder and inventory:
+```
+mkdir -p ~/ansible
+nano ~/ansible/inventory.txt
+```
+### Make inventory
+```
+[linux]
+dhcp01-mice
+dhcp02-mice
+util01-mice
+
+[linux:vars]
+ansible_user=mice
+ansible_ssh_private_key_file=~/.ssh/id_ed25519
+```
