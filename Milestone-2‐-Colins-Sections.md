@@ -1,10 +1,12 @@
 # Milestone 2
 ### This Page shows the complete configuration for MGMT02, including the Installation of Ansible and the configuration of the Ansible controller and nodes. 
 # Milestone 2 Objectives
-* [Configure MGMT02](#-Configuring-MGMT02)
-* [Configure Ansible Controller and Nodes](#-Configure-Ansible-Confroller-and-Nodes)
 
-# Configuring MGMT02
+* [Configure MGMT02](#-Configuring-MGMT02)
+* [Configure Ansible Controller and Nodes](#-Configure-Ansible-Controller-and-Nodes)
+
+<h1> Configuring MGMT02</h1>
+
 ### Create sudo user mice
 ```
 sudo adduser mice
@@ -49,7 +51,8 @@ sudo apt install -y ansible
 ansible --version
 ```
 
-# Configure Ansible Controller and Nodes
+<h1> Configure Ansible Controller and Nodes</h1>
+
 ## Install and configure OpenSSH
 ```
 sudo apt install -y ansible openssh-client sshpass
