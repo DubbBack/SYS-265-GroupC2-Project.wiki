@@ -1,0 +1,48 @@
+# Milestone 2 Objectives
+* [Configure MGMT02](#-Configuring-MGMT02)
+* [Configure Ansible Controller and Nodes](#-Configure-Ansible-Confroller-and-Nodes)
+
+# Configuring MGMT02
+### Create sudo user mice
+```
+sudo adduser mice
+```
+pw GiantMouse#20
+```
+sudo usermod -aG sudo mice
+```
+### Configure IP and Hostname
+```
+sudo nano /etc/netplan/50-cloud-init.yaml
+```
+<img width="317" height="370" alt="image" src="https://github.com/user-attachments/assets/a8c7c6d8-61e4-4504-8fff-a0af1f4350bf" />
+
+```
+sudo netplan try
+sudo netplan apply
+ip a
+```
+Because this is a 50-cloud-init.yaml file, cloud-init may overwrite it on reboot. To prevent that, create:
+```
+sudo nano /etc/cloud/cloud.cfg.d/99-disable-network-config.cfg
+```
+<img width="354" height="87" alt="image" src="https://github.com/user-attachments/assets/89fe1f45-b174-4bd5-a32f-6f56ad903363" />
+
+```
+sudo hostnamectl set-hostname mgmt02-mice
+sudo nano /etc/hosts
+```
+<img width="587" height="232" alt="image" src="https://github.com/user-attachments/assets/65845143-422e-40c4-9133-95be275a24dc" />
+
+``` 
+sudo reboot 
+```
+## Installing Ansible
+```
+sudo apt update
+sudo apt install -y ansible
+```
+### Verify:
+```
+ansible --version
+```
