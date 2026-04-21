@@ -18,7 +18,7 @@ This journal covers everything I worked on for **Milestone 3 for DFS1 and DFS2 a
  
 - [Environment and Systems Used](#-environment-and-systems-used)
 - [Part 1 — #25 DFS1 and DFS2 Setup](#-part-1--25-dfs1-and-dfs2-setup)
-- [Part 2 — #26 W1–W2 Remote Desktop GPO](#-part-2--26-w1w2-remote-desktop-gpo)
+- [Part 2 — #26 W1-W2 Remote Desktop GPO](#-part-2--26-w1-w2-remote-desktop-gpo)
 - [Part 3 — #27 Corporate Wallpaper GPO](#-part-3--27-corporate-wallpaper-gpo)
 - [Part 4 — #28 DFS-Based Home Folders and Profiles](#-part-4--28-dfs-based-home-folders-and-profiles)
 - [Full Command List by System](#-full-command-list-by-system)
