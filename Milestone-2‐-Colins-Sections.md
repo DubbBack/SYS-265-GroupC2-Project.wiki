@@ -1,3 +1,5 @@
+# Milestone 2
+### This Page shows the complete configuration for MGMT02, including the Installation of Ansible and the configuration of the Ansible controller and nodes. 
 # Milestone 2 Objectives
 * [Configure MGMT02](#-Configuring-MGMT02)
 * [Configure Ansible Controller and Nodes](#-Configure-Ansible-Confroller-and-Nodes)
@@ -84,3 +86,5 @@ util01-mice
 ansible_user=mice
 ansible_ssh_private_key_file=~/.ssh/id_ed25519
 ```
+The above configurations are sufficient for milestone 2; however, the following inventory configuration is for the complete environment
+<img width="312" height="339" alt="image" src="https://github.com/user-attachments/assets/a7b3bebf-49d6-4927-9c42-474b11ea810b" />
