@@ -33,7 +33,7 @@ ansible-playbook -i ansible/inventory.txt install.yml --ask-become-pass
 ssh mice@util01-mice "cowsay "Ansible Works""
 ```
 
-<h1> Using Ansible to Create Users </h1>
+<h1> Using Ansible to Install yum Packages </h1>
 
 ### Using Ansible to install a yum package on util01-mice
 Create yum package install playbook
